@@ -10,7 +10,7 @@ public class Cellulare {
 
 	public void ricarica() {
 		System.out.println("Seleziona l'importo da ricaricare tra le opzioni: 5.0€, 10.0€ , 25.0€ ");
-		double importoRicarica = scanner.nextDouble();
+		int importoRicarica = scanner.nextInt();
 		if(scanner.hasNextLine()) scanner.nextLine();
 		creditoDisponibile += importoRicarica;
 		System.out.println("SMS: Grazie per aver effettuato la ricarica di " + importoRicarica + " €");
@@ -59,7 +59,7 @@ public class Cellulare {
 		System.out.println("Componi il numero che vuoi chiamare: ");
 		String numero = scanner.nextLine();
 		String inizialeNumero = numero.substring(0, 1);
-		if (inizialeNumero.equals("3") || inizialeNumero.equals("9")) {
+		if (inizialeNumero.equals("3") || inizialeNumero.equals("0")) {
 			System.out.println("Verifico credito....");
 		} else {
 			System.out.println("Il numero è errato, deve iniziare con 3 o con 0");

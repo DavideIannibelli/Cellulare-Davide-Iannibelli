@@ -6,6 +6,7 @@ public class CellulareTest {
 	private static Scanner scanner = new Scanner(System.in);
 	private static Cellulare cellulare = new Cellulare();
 
+	
 	public static void main(String[] args) {
 		
 		int scelta;
